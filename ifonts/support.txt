@@ -1,0 +1,35 @@
+iFonts Destek
+--------------------------------
+iFonts, iOS 17 veya iPadOS 17 ve üzeri sürümlerde çalışır. Üyelik gerektirmez.
+
+İlk harfimi nasıl kaydederim?
+Defterim → Büyük harfler bölümünden örneğin C harfini seçin. Turuncu kısımları tamamlayın. %60 benzerliğe ulaştığınızda Kaydet ve ilerle seçeneği açılır. %75’te iki, %90’da üç yıldız kazanırsınız.
+
+Klavyeyi nasıl eklerim?
+Ayarlar → Genel → Klavye → Klavyeler → Yeni Klavye Ekle bölümünden iFonts’u seçin. Yazarken dünya simgesine basılı tutup iFonts’a geçin. Klavyem sekmesindeki alanda deneyebilirsiniz. Parola ve bazı telefon alanlarında iOS kendi klavyesini açar.
+
+WhatsApp’ta el yazımı nasıl paylaşırım?
+Metin olarak yazarken yazı tipini kullandığınız uygulama belirler. El yazınızın aynı görünmesi için iFonts’ta Yaz bölümünü açın, mesajınızı yazın ve Paylaş ile WhatsApp’ı seçin.
+
+Yazım önerisinin dilini nasıl seçerim?
+Metin modunda veya Yaz sekmesinde TR, EN ya da görünen dil koduna dokunun. Otomatik seçeneği cihazın tercih ettiği dili kullanır. Metin alanı farklı bir dil bildirirse klavye bu dili kullanabilir. Desteklenen bir dili seçebilir veya önerileri kapatabilirsiniz. Bu seçim Türkçe Q tuş dizilimini değiştirmez. Yazdığınız kelime yalnızca öneriye dokunduğunuzda değişir. Bazı dillerde veya metin alanlarında öneri çıkmayabilir.
+
+Emoji nasıl eklerim? İmleci nasıl taşırım?
+Gülen yüze dokunun ve iFonts’un emoji listesini yatay kaydırın. Harflere dönmek için ABC’ye dokunun. Boşluk tuşuna dokunduğunuzda bir boşluk eklenir. Parmağınızı tuş üzerinde sağa veya sola sürükleyerek imleci taşıyabilirsiniz.
+
+Tam Erişim gerekli mi?
+Metin yazmak ve ana uygulamadan paylaşmak için gerekmez. Klavyenin Görsel modunda panoya resim kopyalamak için gerekir.
+
+Yazı tipimi nasıl kaydederim?
+Klavyem → Yazı tipi dosyam → Yazı tipini paylaş yolunu izleyin. Dosyayı .ttf biçiminde kaydedebilir ve yazı tipi içe aktarmayı destekleyen uygulamalarda kullanabilirsiniz.
+
+Çizimlerimi nasıl silebilirim?
+Klavyem → Gizlilik → Tüm çizimleri sil → Tümünü sil adımlarını izleyin. Bu işlem geri alınamaz.
+
+Reklam tercihlerimi nasıl değiştiririm?
+Seçenek sunulduğunda Klavyem → Gizlilik → Reklam gizlilik seçenekleri bölümünü kullanın.
+
+Destek için cihaz modelinizi, işletim sistemi sürümünü, Defterim → ⓘ bölümündeki uygulama sürümünü ve sorunun yaşandığı adımı yazın. Parolanızı, özel mesajlarınızı veya kişisel çizimlerinizi göndermeyin.
+
+Geliştirici: Sedat Bayram
+İletişim: bayramsedat@gmail.com

@@ -1,0 +1,23 @@
+iFonts Gizlilik Politikası
+--------------------------------
+iFonts, kullanıcıların kendi el yazılarıyla harf, rakam ve özel karakterler çizmelerine, klavyelerini kişiselleştirmelerine ve el yazılarını paylaşmalarına yardımcı olmak amacıyla geliştirilmiştir.
+
+Uygulama üyelik gerektirmez. Çizimler, benzerlik puanları ve ilerleme bilgileri kullanıcının cihazında saklanır. Ana uygulama ve iFonts klavyesi çizimlere aynı cihazdaki ortak klasörden erişir.
+
+iFonts klavyesi internete bağlanmaz, tuş vuruşlarını kaydetmez ve reklam göstermez. Yazılan karakterler, kullanıcının yazı yazdığı uygulamaya iletilir. Çizimler ve mesaj içerikleri geliştiriciye veya reklam sağlayıcılarına gönderilmez.
+
+Yazım önerileri açıkken iFonts klavyesi, yazı yazılan uygulamanın sağladığı metinden imlecin hemen önündeki kelimeyi belirler. Yazım denetimi cihazda yapılır. Yazılan metin ve öneriler iFonts tarafından dosyaya kaydedilmez, geliştiriciye veya reklam sağlayıcılarına gönderilmez. Düzeltme yalnızca kullanıcı öneriye dokunduğunda uygulanır. Öneriler dil düğmesinden kapatılabilir.
+
+Metin yazmak için Tam Erişim gerekmez. Bu izin yalnızca klavyeden görsel kopyalamak için kullanılır. Paylaşılan görseller ve yazı tipi dosyaları, kullanıcının seçtiği uygulamanın gizlilik koşullarına tabidir.
+
+iFonts, ana uygulamada Google AdMob’dan yalnızca sınırlı reklam (Limited Ads) ister. Kişiselleştirme, yayıncı birinci taraf kimliği ve Google reklam SDK’sının otomatik çökme raporlaması kapalıdır. Google, reklam sunumu, izin yönetimi, toplu ölçüm, analiz ve güvenlik için IP adresi, yaklaşık konum, reklam ve uygulama etkileşimleri, performans bilgileri ve diğer tanılama verilerini işleyebilir. Geçersiz trafiği önlemek için cihaz tanımlayıcıları veya yerel depolama kullanılabilir. iFonts, cihaz kimliğini başka şirketlerin verileriyle reklam hedefleme veya ölçüm amacıyla eşleştirmez. Sunulduğunda tercihlerini Klavyem → Gizlilik → Reklam gizlilik seçenekleri bölümünden değiştirebilirsin.
+
+Kullanıcılar, Klavyem → Gizlilik → Tüm çizimleri sil → Tümünü sil adımlarını izleyerek çizimlerini ve puanlarını silebilir. Daha önce paylaşılan dosyalar ve cihaz yedekleri ayrıca yönetilir.
+
+Ayrıntılı gizlilik politikası: https://sedatbayram.github.io/ifonts/privacy.html
+Google Gizlilik Politikası: https://policies.google.com/privacy?hl=tr
+
+Bu gizlilik politikası hakkında sorularınız ve kişisel verilerinizle ilgili talepleriniz için: bayramsedat@gmail.com
+
+Geliştirici: Sedat Bayram
+Son güncelleme: 18 Aralık 2026
